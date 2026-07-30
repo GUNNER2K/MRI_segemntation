@@ -129,9 +129,9 @@ python Section\ 2\ Train_Eval_Model/src/run_ml_pipeline.py
 
 ## Dataset
 
-The project uses a modified version of the **Medical Segmentation Decathlon – Hippocampus** dataset provided through the Udacity AI for Healthcare Nanodegree.
+The project uses the dataset in https://www.kaggle.com/datasets/andrewmvd/hippocampus-segmentation-in-mri-images. 
 
-The dataset is **not included** in this repository due to licensing restrictions.
+The dataset is **not included** in this repository due to size constraint.
 
 ---
 
