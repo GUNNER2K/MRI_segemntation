@@ -15,6 +15,10 @@ This project demonstrates a complete medical imaging pipeline consisting of:
 
 The objective is to automate hippocampal volume estimation, a clinically relevant biomarker for monitoring Alzheimer's disease progression.
 
+
+![alt text](image.png)
+
+![alt text](image-2.png)
 ---
 
 ## Project Pipeline
@@ -63,6 +67,7 @@ Clinical Deployment Simulation
 
 The model exceeded the target performance requirements for hippocampus segmentation.
 
+![alt text](image-1.png)
 ---
 
 ## Technologies
