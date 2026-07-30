@@ -1,5 +1,5 @@
 """
-Here we do inference on a DICOM volume, constructing the volume first, and then sending it to the
+ Here we do inference on a DICOM volume, constructing the volume first, and then sending it to the
 clinical archive
 
 This code will do the following:

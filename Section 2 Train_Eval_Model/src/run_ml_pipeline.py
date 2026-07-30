@@ -1,5 +1,5 @@
 """
-This file contains code that will kick off training and testing processes
+ This file contains code that will kick off training and testing processes
 """
 import os
 import json
