@@ -1,4 +1,4 @@
-name: hippo-segmentation
+name:  hippo-segmentation
 channels:
   - pytorch
   - anaconda-fusion
